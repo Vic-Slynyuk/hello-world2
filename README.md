@@ -1,5 +1,3 @@
-Changes added to the file. 
-
 # hello-world2
 Version Control system is a system that records file changes over time to avoid saving multiple copies. It records all made changes with a full history track, like who made the change, when this was done, the reason etc. 
 The main benefits of Version Control for developers include:
